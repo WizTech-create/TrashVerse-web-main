@@ -948,7 +948,7 @@ function JoinTeam() {
                     children: [
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("h4t", {
                             className: "text-2xl font-semibold text-green-800 mb-3 ml-2.5 mt-2",
-                            children: "We are hiring Field Supervisors!"
+                            children: "We are hiring Recycling Agent!"
                         }, void 0, false, {
                             fileName: "[project]/Desktop/TrashVerseWeb-updated/components/JoinUs.js",
                             lineNumber: 22,
