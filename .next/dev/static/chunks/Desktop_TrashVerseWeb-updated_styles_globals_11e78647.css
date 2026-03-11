@@ -638,10 +638,6 @@
     height: calc(var(--spacing) * 100);
   }
 
-  .h-150 {
-    height: calc(var(--spacing) * 150);
-  }
-
   .h-200 {
     height: calc(var(--spacing) * 200);
   }
@@ -773,6 +769,10 @@
 
   .items-center {
     align-items: center;
+  }
+
+  .items-start {
+    align-items: flex-start;
   }
 
   .justify-between {
@@ -1645,8 +1645,8 @@
   }
 
   @media (min-width: 48rem) {
-    .md\:grid-cols-3 {
-      grid-template-columns: repeat(3, minmax(0, 1fr));
+    .md\:grid-cols-4 {
+      grid-template-columns: repeat(4, minmax(0, 1fr));
     }
   }
 
@@ -1967,8 +1967,39 @@ h4t {
 divcon {
   place-content: center;
   align-items: center;
-  margin-top: 15%;
-  margin-left: 15%;
+  margin-top: 10%;
+  margin-left: 20%;
+}
+
+divspo {
+  align-items: center;
+  margin-top: 10%;
+  margin-left: -25%;
+}
+
+divcop {
+  align-content: center;
+  margin-bottom: 5%;
+  display: flex;
+}
+
+divcons {
+  margin-bottom: 5%;
+  padding-top: 10%;
+  display: block;
+}
+
+divcop1 {
+  align-content: center;
+  margin-bottom: 10%;
+  display: flex;
+}
+
+divcop2 {
+  align-content: center;
+  margin-bottom: 3%;
+  margin-left: 35%;
+  display: flex;
 }
 
 divcopy {

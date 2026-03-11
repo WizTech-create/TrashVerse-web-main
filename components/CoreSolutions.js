@@ -3,7 +3,7 @@ import { BarChart3, Truck, Wallet,} from "lucide-react";
 
 export default function CoreSolutions() {
   return (
-    <section className="container-x h-200">
+    <section className="container-x h-200 w-full bg-white py-16 px-6 md:px-20 max-w-7xl mx-auto">
       <div className="w-full text-center mb-1">   
       <h2 className="text-[32px] px font-semibold mb-5">Our Core Solutions<div2 className=" flex justify-center" /></h2>
       <div className=" flex justify-center" />
@@ -39,7 +39,7 @@ export default function CoreSolutions() {
           </h3text>          
           <p className="text-[18px] leading-[1.6] text-gray-500">
             <ptext>
-            Earn digital rewards for every kilogram of 
+            Earn digital rewards for every kilogram 
             </ptext>
           </p>
           <ptext className="text-[18px] leading-[1.6] text-gray-500">

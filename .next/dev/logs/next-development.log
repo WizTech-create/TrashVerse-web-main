@@ -1,4 +1,884 @@
-[00:00:04.906] Server  LOG     ✓ Ready in 3.8s
-[00:00:58.622] Browser WARN    Image with src "/images/logo.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
-[00:01:14.715] Browser WARN    Image with src "/images/logo.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
-[00:01:47.757] Browser WARN    Image with src "/images/logo.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[00:00:03.246] Server  LOG     ✓ Ready in 2.5s
+[00:00:10.773] Server  ERROR   Received `true` for a non-boolean attribute `rounded-full`.
+
+If you want to write it to the DOM, pass a string instead: rounded-full="true" or rounded-full={value.toString()}.
+[00:00:11.966] Browser ERROR   Received `%s` for a non-boolean attribute `%s`.
+
+If you want to write it to the DOM, pass a string instead: %s="%s" or %s={value.toString()}. true rounded-full rounded-full true rounded-full
+[00:00:11.967] Browser WARN    Image with src "/images/starich.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[00:00:11.967] Browser WARN    Image with src "/images/science.jpeg" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[00:00:11.967] Browser WARN    Image with src "/images/ighub.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[00:00:11.967] Browser WARN    Image with src "/images/logo.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[00:00:20.894] Browser ERROR   The tag <%s> is unrecognized in this browser. If you meant to render a React component, start its name with an uppercase letter. secbutton
+[00:00:20.894] Browser ERROR   The tag <%s> is unrecognized in this browser. If you meant to render a React component, start its name with an uppercase letter. mobutton
+[00:00:20.894] Browser ERROR   The tag <%s> is unrecognized in this browser. If you meant to render a React component, start its name with an uppercase letter. leafborder
+[00:00:20.894] Browser ERROR   The tag <%s> is unrecognized in this browser. If you meant to render a React component, start its name with an uppercase letter. ecoborder
+[00:00:20.894] Browser ERROR   The tag <%s> is unrecognized in this browser. If you meant to render a React component, start its name with an uppercase letter. div2
+[00:00:20.894] Browser ERROR   The tag <%s> is unrecognized in this browser. If you meant to render a React component, start its name with an uppercase letter. divicon
+[00:00:20.894] Browser ERROR   The tag <%s> is unrecognized in this browser. If you meant to render a React component, start its name with an uppercase letter. h3text
+[00:00:20.894] Browser ERROR   The tag <%s> is unrecognized in this browser. If you meant to render a React component, start its name with an uppercase letter. ptext3
+[00:00:20.894] Browser ERROR   The tag <%s> is unrecognized in this browser. If you meant to render a React component, start its name with an uppercase letter. ptext2
+[00:00:20.894] Browser ERROR   The tag <%s> is unrecognized in this browser. If you meant to render a React component, start its name with an uppercase letter. ptext
+[00:00:20.894] Browser ERROR   The tag <%s> is unrecognized in this browser. If you meant to render a React component, start its name with an uppercase letter. divbod
+[00:00:20.894] Browser ERROR   The tag <%s> is unrecognized in this browser. If you meant to render a React component, start its name with an uppercase letter. divcard
+[00:00:20.894] Browser ERROR   The tag <%s> is unrecognized in this browser. If you meant to render a React component, start its name with an uppercase letter. h1text
+[00:00:20.894] Browser ERROR   The tag <%s> is unrecognized in this browser. If you meant to render a React component, start its name with an uppercase letter. div6
+[00:00:20.894] Browser ERROR   The tag <%s> is unrecognized in this browser. If you meant to render a React component, start its name with an uppercase letter. li1
+[00:00:20.894] Browser ERROR   The tag <%s> is unrecognized in this browser. If you meant to render a React component, start its name with an uppercase letter. divp
+[00:00:20.894] Browser ERROR   The tag <%s> is unrecognized in this browser. If you meant to render a React component, start its name with an uppercase letter. h4t
+[00:00:20.894] Browser ERROR   The tag <%s> is unrecognized in this browser. If you meant to render a React component, start its name with an uppercase letter. joindiv
+[00:00:20.894] Browser ERROR   The tag <%s> is unrecognized in this browser. If you meant to render a React component, start its name with an uppercase letter. openbutton
+[00:00:20.894] Browser ERROR   The tag <%s> is unrecognized in this browser. If you meant to render a React component, start its name with an uppercase letter. divcop
+[00:00:20.894] Browser ERROR   The tag <%s> is unrecognized in this browser. If you meant to render a React component, start its name with an uppercase letter. divcon
+[00:00:20.894] Browser ERROR   The tag <%s> is unrecognized in this browser. If you meant to render a React component, start its name with an uppercase letter. divcop1
+[00:00:20.894] Browser ERROR   The tag <%s> is unrecognized in this browser. If you meant to render a React component, start its name with an uppercase letter. divcopy
+[00:00:24.894] Browser ERROR   Received `%s` for a non-boolean attribute `%s`.
+
+If you want to write it to the DOM, pass a string instead: %s="%s" or %s={value.toString()}. true rounded-full rounded-full true rounded-full
+[00:00:24.894] Browser WARN    Image with src "/images/logo.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[00:00:24.894] Browser WARN    Image with src "/images/science.jpeg" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[00:00:24.894] Browser WARN    Image with src "/images/starich.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[00:00:24.894] Browser WARN    Image with src "/images/ighub.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[00:01:27.202] Server  LOG     ✓ Compiled in 983ms
+[00:01:27.278] Browser ERROR   unhandledRejection: Error: No link element found for chunk /_next/static/chunks/Desktop_TrashVerseWeb-updated_styles_globals_11e78647.css
+[00:01:48.744] Server  LOG     ✓ Compiled in 60ms
+[00:01:48.790] Browser ERROR   uncaughtError: NotFoundError: Failed to execute 'removeChild' on 'Node': The node to be removed is not a child of this node.
+[00:01:48.790] Browser ERROR   uncaughtError: NotFoundError: Failed to execute 'removeChild' on 'Node': The node to be removed is not a child of this node.
+[00:01:48.790] Browser ERROR   uncaughtError: NotFoundError: Failed to execute 'removeChild' on 'Node': The node to be removed is not a child of this node.
+[00:01:52.492] Server  LOG     ✓ Compiled in 45ms
+[00:01:56.861] Server  LOG     ✓ Compiled in 59ms
+[00:02:00.320] Server  LOG     ✓ Compiled in 61ms
+[00:02:02.901] Server  LOG     ✓ Compiled in 52ms
+[00:02:04.891] Server  LOG     ✓ Compiled in 72ms
+[00:02:04.963] Browser ERROR   unhandledRejection: Error: No link element found for chunk /_next/static/chunks/Desktop_TrashVerseWeb-updated_styles_globals_11e78647.css
+[00:02:19.568] Server  LOG     ✓ Compiled in 49ms
+[00:02:31.164] Server  LOG     ✓ Compiled in 52ms
+[00:02:39.931] Server  LOG     ✓ Compiled in 67ms
+[00:02:40.003] Browser ERROR   unhandledRejection: Error: No link element found for chunk /_next/static/chunks/Desktop_TrashVerseWeb-updated_styles_globals_11e78647.css
+[00:02:43.350] Server  LOG     ✓ Compiled in 51ms
+[00:02:46.971] Server  LOG     ✓ Compiled in 38ms
+[00:03:01.670] Server  LOG     ✓ Compiled in 62ms
+[00:03:01.758] Browser ERROR   unhandledRejection: Error: No link element found for chunk /_next/static/chunks/Desktop_TrashVerseWeb-updated_styles_globals_11e78647.css
+[00:03:07.813] Server  LOG     ✓ Compiled in 68ms
+[00:03:07.885] Browser ERROR   unhandledRejection: Error: No link element found for chunk /_next/static/chunks/Desktop_TrashVerseWeb-updated_styles_globals_11e78647.css
+[00:03:10.586] Server  LOG     ✓ Compiled in 77ms
+[00:03:10.689] Browser ERROR   unhandledRejection: Error: No link element found for chunk /_next/static/chunks/Desktop_TrashVerseWeb-updated_styles_globals_11e78647.css
+[00:03:12.894] Server  LOG     ✓ Compiled in 60ms
+[00:03:12.965] Browser ERROR   unhandledRejection: Error: No link element found for chunk /_next/static/chunks/Desktop_TrashVerseWeb-updated_styles_globals_11e78647.css
+[00:03:19.749] Server  LOG     ✓ Compiled in 55ms
+[00:03:29.892] Browser ERROR   Received `%s` for a non-boolean attribute `%s`.
+
+If you want to write it to the DOM, pass a string instead: %s="%s" or %s={value.toString()}. true rounded-full rounded-full true rounded-full
+[00:03:29.892] Browser WARN    Image with src "/images/science.jpeg" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[00:03:29.892] Browser WARN    Image with src "/images/logo.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[00:03:29.892] Browser WARN    Image with src "/images/starich.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[00:03:29.892] Browser WARN    Image with src "/images/ighub.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[00:03:45.880] Browser ERROR   Received `%s` for a non-boolean attribute `%s`.
+
+If you want to write it to the DOM, pass a string instead: %s="%s" or %s={value.toString()}. true rounded-full rounded-full true rounded-full
+[00:03:45.881] Browser WARN    Image with src "/images/logo.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[00:03:45.881] Browser WARN    Image with src "/images/science.jpeg" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[00:03:45.881] Browser WARN    Image with src "/images/starich.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[00:03:45.881] Browser WARN    Image with src "/images/ighub.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[00:03:54.227] Server  LOG     ✓ Compiled in 52ms
+[00:04:02.240] Server  LOG     ✓ Compiled in 51ms
+[00:04:11.705] Browser ERROR   Received `%s` for a non-boolean attribute `%s`.
+
+If you want to write it to the DOM, pass a string instead: %s="%s" or %s={value.toString()}. true rounded-full rounded-full true rounded-full
+[00:04:11.705] Browser WARN    Image with src "/images/science.jpeg" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[00:04:11.705] Browser WARN    Image with src "/images/ighub.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[00:04:11.705] Browser WARN    Image with src "/images/logo.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[00:04:11.705] Browser WARN    Image with src "/images/starich.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[00:04:39.087] Browser ERROR   Received `%s` for a non-boolean attribute `%s`.
+
+If you want to write it to the DOM, pass a string instead: %s="%s" or %s={value.toString()}. true rounded-full rounded-full true rounded-full
+[00:04:39.087] Browser WARN    Image with src "/images/logo.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[00:04:39.087] Browser WARN    Image with src "/images/science.jpeg" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[00:04:39.087] Browser WARN    Image with src "/images/starich.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[00:04:39.087] Browser WARN    Image with src "/images/ighub.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[00:07:06.671] Server  LOG     ✓ Compiled in 77ms
+[00:07:10.604] Server  LOG     ✓ Compiled in 43ms
+[00:07:18.414] Server  LOG     ✓ Compiled in 36ms
+[00:07:25.011] Server  LOG     ✓ Compiled in 40ms
+[00:07:28.143] Server  LOG     ✓ Compiled in 46ms
+[00:07:35.135] Server  LOG     ✓ Compiled in 51ms
+[00:07:38.971] Server  LOG     ✓ Compiled in 147ms
+[00:07:39.077] Browser ERROR   ./Desktop/TrashVerseWeb-updated/components/ContactUs.js:54:68
+Parsing ecmascript source code failed
+  52 |               </li>
+  53 |               <li className="hover:text-green-700 cursor-pointer flex items-center rounded-full gap-2 mb-5 mt-4">
+> 54 |                 <Image src="/images/starich.png" width={30} height=50} alt="Abia State Ministry of Science and Technology" />
+     |                                                                    ^^
+  55 |                 Starich Recycling Technology Co.LTD
+  56 |               </li>
+  57 |               <li className="hover:text-green-700 cursor-pointer flex items-center rounded-full gap-2 mb-5 mt-4">
+
+Expected '</', got 'numeric literal'
+
+Import traces:
+  Browser:
+    ./Desktop/TrashVerseWeb-updated/components/ContactUs.js
+    ./Desktop/TrashVerseWeb-updated/pages/index.js
+
+  SSR:
+    ./Desktop/TrashVerseWeb-updated/components/ContactUs.js
+    ./Desktop/TrashVerseWeb-updated/pages/index.js
+[00:07:39.101] Browser ERROR   ./Desktop/TrashVerseWeb-updated/components/ContactUs.js:54:68
+Parsing ecmascript source code failed
+  52 |               </li>
+  53 |               <li className="hover:text-green-700 cursor-pointer flex items-center rounded-full gap-2 mb-5 mt-4">
+> 54 |                 <Image src="/images/starich.png" width={30} height=50} alt="Abia State Ministry of Science and Technology" />
+     |                                                                    ^^
+  55 |                 Starich Recycling Technology Co.LTD
+  56 |               </li>
+  57 |               <li className="hover:text-green-700 cursor-pointer flex items-center rounded-full gap-2 mb-5 mt-4">
+
+Expected '</', got 'numeric literal'
+
+Import traces:
+  Browser:
+    ./Desktop/TrashVerseWeb-updated/components/ContactUs.js
+    ./Desktop/TrashVerseWeb-updated/pages/index.js
+
+  SSR:
+    ./Desktop/TrashVerseWeb-updated/components/ContactUs.js
+    ./Desktop/TrashVerseWeb-updated/pages/index.js
+[00:07:41.567] Server  LOG     ✓ Compiled in 43ms
+[00:07:44.500] Server  LOG     ✓ Compiled in 37ms
+[00:07:50.279] Server  LOG     ✓ Compiled in 54ms
+[00:07:57.774] Server  LOG     ✓ Compiled in 35ms
+[00:08:05.751] Server  LOG     ✓ Compiled in 54ms
+[00:08:11.906] Server  LOG     ✓ Compiled in 61ms
+[00:08:15.284] Server  LOG     ✓ Compiled in 42ms
+[00:08:46.899] Server  LOG     ✓ Compiled in 47ms
+[00:08:59.810] Server  LOG     ✓ Compiled in 41ms
+[00:09:13.683] Server  LOG     ✓ Compiled in 40ms
+[00:09:27.309] Server  LOG     ✓ Compiled in 43ms
+[00:09:27.362] Browser ERROR   Received `%s` for a non-boolean attribute `%s`.
+
+If you want to write it to the DOM, pass a string instead: %s="%s" or %s={value.toString()}. true mt mt true mt
+[00:09:27.362] Browser ERROR   Received `%s` for a non-boolean attribute `%s`.
+
+If you want to write it to the DOM, pass a string instead: %s="%s" or %s={value.toString()}. true mt mt true mt
+[00:09:29.026] Server  LOG     ✓ Compiled in 39ms
+[00:09:29.075] Browser ERROR   Received `%s` for a non-boolean attribute `%s`.
+
+If you want to write it to the DOM, pass a string instead: %s="%s" or %s={value.toString()}. true mt- mt- true mt-
+[00:09:29.091] Browser ERROR   Received `%s` for a non-boolean attribute `%s`.
+
+If you want to write it to the DOM, pass a string instead: %s="%s" or %s={value.toString()}. true mt- mt- true mt-
+[00:09:32.556] Server  LOG     ✓ Compiled in 50ms
+[00:09:32.581] Browser ERROR   Received `%s` for a non-boolean attribute `%s`.
+
+If you want to write it to the DOM, pass a string instead: %s="%s" or %s={value.toString()}. true mt-20 mt-20 true mt-20
+[00:09:32.624] Browser ERROR   Received `%s` for a non-boolean attribute `%s`.
+
+If you want to write it to the DOM, pass a string instead: %s="%s" or %s={value.toString()}. true mt-20 mt-20 true mt-20
+[00:09:32.624] Browser ERROR   unhandledRejection: Error: No link element found for chunk /_next/static/chunks/Desktop_TrashVerseWeb-updated_styles_globals_11e78647.css
+[00:09:50.347] Server  LOG     ✓ Compiled in 37ms
+[00:09:50.431] Browser ERROR   uncaughtError: NotFoundError: Failed to execute 'removeChild' on 'Node': The node to be removed is not a child of this node.
+[00:09:50.431] Browser ERROR   uncaughtError: NotFoundError: Failed to execute 'removeChild' on 'Node': The node to be removed is not a child of this node.
+[00:09:50.432] Browser ERROR   uncaughtError: NotFoundError: Failed to execute 'removeChild' on 'Node': The node to be removed is not a child of this node.
+[00:09:51.763] Server  LOG     ✓ Compiled in 39ms
+[00:09:52.918] Server  LOG     ✓ Compiled in 44ms
+[00:09:53.031] Browser ERROR   ./Desktop/TrashVerseWeb-updated/components/ContactUs.js:58:74
+Parsing ecmascript source code failed
+  56 |               </li>
+  57 |               <li className="hover:text-green-700 cursor-pointer flex items-center rounded-full gap-2 mb-5 mt-4">
+> 58 |                 <Image src="/images/ighub.png" width={35} height={5} mt= alt="Innovation Growth Hub (iGHUB)" />
+     |                                                                          ^^^
+  59 |                 Innovation Growth Hub (iGHUB)
+  60 |               </li>
+  61 |             </ul>
+
+Expected '</', got 'ident'
+
+Import traces:
+  Browser:
+    ./Desktop/TrashVerseWeb-updated/components/ContactUs.js
+    ./Desktop/TrashVerseWeb-updated/pages/index.js
+
+  SSR:
+    ./Desktop/TrashVerseWeb-updated/components/ContactUs.js
+    ./Desktop/TrashVerseWeb-updated/pages/index.js
+[00:09:53.031] Browser ERROR   ./Desktop/TrashVerseWeb-updated/components/ContactUs.js:58:74
+Parsing ecmascript source code failed
+  56 |               </li>
+  57 |               <li className="hover:text-green-700 cursor-pointer flex items-center rounded-full gap-2 mb-5 mt-4">
+> 58 |                 <Image src="/images/ighub.png" width={35} height={5} mt= alt="Innovation Growth Hub (iGHUB)" />
+     |                                                                          ^^^
+  59 |                 Innovation Growth Hub (iGHUB)
+  60 |               </li>
+  61 |             </ul>
+
+Expected '</', got 'ident'
+
+Import traces:
+  Browser:
+    ./Desktop/TrashVerseWeb-updated/components/ContactUs.js
+    ./Desktop/TrashVerseWeb-updated/pages/index.js
+
+  SSR:
+    ./Desktop/TrashVerseWeb-updated/components/ContactUs.js
+    ./Desktop/TrashVerseWeb-updated/pages/index.js
+[00:09:55.761] Browser ERROR   ./Desktop/TrashVerseWeb-updated/components/ContactUs.js:58:76
+Parsing ecmascript source code failed
+  56 |               </li>
+  57 |               <li className="hover:text-green-700 cursor-pointer flex items-center rounded-full gap-2 mb-5 mt-4">
+> 58 |                 <Image src="/images/ighub.png" width={35} height={5} mt={} alt="Innovation Growth Hub (iGHUB)" />
+     |                                                                            ^^^
+  59 |                 Innovation Growth Hub (iGHUB)
+  60 |               </li>
+  61 |             </ul>
+
+Expected '</', got 'ident'
+
+Import traces:
+  Browser:
+    ./Desktop/TrashVerseWeb-updated/components/ContactUs.js
+    ./Desktop/TrashVerseWeb-updated/pages/index.js
+
+  SSR:
+    ./Desktop/TrashVerseWeb-updated/components/ContactUs.js
+    ./Desktop/TrashVerseWeb-updated/pages/index.js
+[00:09:55.761] Browser ERROR   ./Desktop/TrashVerseWeb-updated/components/ContactUs.js:58:76
+Parsing ecmascript source code failed
+  56 |               </li>
+  57 |               <li className="hover:text-green-700 cursor-pointer flex items-center rounded-full gap-2 mb-5 mt-4">
+> 58 |                 <Image src="/images/ighub.png" width={35} height={5} mt={} alt="Innovation Growth Hub (iGHUB)" />
+     |                                                                            ^^^
+  59 |                 Innovation Growth Hub (iGHUB)
+  60 |               </li>
+  61 |             </ul>
+
+Expected '</', got 'ident'
+
+Import traces:
+  Browser:
+    ./Desktop/TrashVerseWeb-updated/components/ContactUs.js
+    ./Desktop/TrashVerseWeb-updated/pages/index.js
+
+  SSR:
+    ./Desktop/TrashVerseWeb-updated/components/ContactUs.js
+    ./Desktop/TrashVerseWeb-updated/pages/index.js
+[00:09:58.868] Server  LOG     ✓ Compiled in 45ms
+[00:10:03.377] Server  LOG     ✓ Compiled in 56ms
+[00:10:06.452] Server  LOG     ✓ Compiled in 36ms
+[00:10:15.502] Server  LOG     ✓ Compiled in 41ms
+[00:10:25.228] Server  LOG     ✓ Compiled in 43ms
+[00:10:29.868] Server  LOG     ✓ Compiled in 57ms
+[00:10:43.236] Server  LOG     ✓ Compiled in 63ms
+[00:10:46.856] Server  LOG     ✓ Compiled in 34ms
+[00:10:48.246] Server  LOG     ✓ Compiled in 35ms
+[00:10:49.995] Server  LOG     ✓ Compiled in 47ms
+[00:10:51.579] Server  LOG     ✓ Compiled in 58ms
+[00:10:51.658] Browser ERROR   unhandledRejection: Error: No link element found for chunk /_next/static/chunks/Desktop_TrashVerseWeb-updated_styles_globals_11e78647.css
+[00:11:04.484] Server  LOG     ✓ Compiled in 35ms
+[00:11:34.339] Server  LOG     ✓ Compiled in 49ms
+[00:11:35.421] Server  LOG     ✓ Compiled in 61ms
+[00:11:36.491] Server  LOG     ✓ Compiled in 43ms
+[00:11:38.739] Server  LOG     ✓ Compiled in 42ms
+[00:11:42.519] Server  LOG     ✓ Compiled in 39ms
+[00:11:49.364] Server  LOG     ✓ Compiled in 47ms
+[00:11:53.264] Server  LOG     ✓ Compiled in 39ms
+[00:12:02.497] Server  LOG     ✓ Compiled in 39ms
+[00:12:06.001] Server  LOG     ✓ Compiled in 42ms
+[00:12:07.220] Server  LOG     ✓ Compiled in 34ms
+[00:12:13.617] Server  LOG     ✓ Compiled in 35ms
+[00:12:18.081] Server  LOG     ✓ Compiled in 47ms
+[00:12:20.781] Server  LOG     ✓ Compiled in 40ms
+[00:12:22.197] Server  LOG     ✓ Compiled in 33ms
+[00:12:25.343] Server  LOG     ✓ Compiled in 58ms
+[00:12:28.860] Server  LOG     ✓ Compiled in 36ms
+[00:12:32.368] Server  LOG     ✓ Compiled in 46ms
+[00:12:34.207] Server  LOG     ✓ Compiled in 31ms
+[00:12:35.918] Server  LOG     ✓ Compiled in 41ms
+[00:12:40.002] Server  LOG     ✓ Compiled in 37ms
+[00:12:42.223] Server  LOG     ✓ Compiled in 42ms
+[00:12:43.818] Server  LOG     ✓ Compiled in 41ms
+[00:12:53.230] Server  LOG     ✓ Compiled in 45ms
+[00:12:59.661] Browser ERROR   Received `%s` for a non-boolean attribute `%s`.
+
+If you want to write it to the DOM, pass a string instead: %s="%s" or %s={value.toString()}. true rounded-full rounded-full true rounded-full
+[00:12:59.661] Browser WARN    Image with src "/images/science.jpeg" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[00:12:59.661] Browser WARN    Image with src "/images/starich.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[00:12:59.661] Browser WARN    Image with src "/images/logo.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[00:12:59.661] Browser WARN    Image with src "/images/ighub.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[00:13:57.076] Browser ERROR   Received `%s` for a non-boolean attribute `%s`.
+
+If you want to write it to the DOM, pass a string instead: %s="%s" or %s={value.toString()}. true rounded-full rounded-full true rounded-full
+[00:13:57.076] Browser WARN    Image with src "/images/logo.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[00:13:57.076] Browser WARN    Image with src "/images/science.jpeg" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[00:13:57.076] Browser WARN    Image with src "/images/starich.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[00:13:57.076] Browser WARN    Image with src "/images/ighub.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[00:14:16.284] Browser ERROR   Received `%s` for a non-boolean attribute `%s`.
+
+If you want to write it to the DOM, pass a string instead: %s="%s" or %s={value.toString()}. true rounded-full rounded-full true rounded-full
+[00:14:16.285] Browser WARN    Image with src "/images/logo.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[00:14:16.285] Browser WARN    Image with src "/images/science.jpeg" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[00:14:16.285] Browser WARN    Image with src "/images/starich.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[00:14:16.285] Browser WARN    Image with src "/images/ighub.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[00:15:13.281] Server  LOG     ✓ Compiled in 45ms
+[00:15:16.685] Server  LOG     ✓ Compiled in 38ms
+[00:15:21.498] Server  LOG     ✓ Compiled in 73ms
+[00:15:27.179] Server  LOG     ✓ Compiled in 47ms
+[00:15:32.627] Server  LOG     ✓ Compiled in 37ms
+[00:15:34.574] Server  LOG     ✓ Compiled in 31ms
+[00:15:36.685] Server  LOG     ✓ Compiled in 122ms
+[00:15:36.749] Browser ERROR   unhandledRejection: Error: No link element found for chunk /_next/static/chunks/Desktop_TrashVerseWeb-updated_styles_globals_11e78647.css
+[00:15:38.325] Server  LOG     ✓ Compiled in 42ms
+[00:15:38.391] Browser ERROR   uncaughtError: NotFoundError: Failed to execute 'removeChild' on 'Node': The node to be removed is not a child of this node.
+[00:15:38.391] Browser ERROR   uncaughtError: NotFoundError: Failed to execute 'removeChild' on 'Node': The node to be removed is not a child of this node.
+[00:15:38.391] Browser ERROR   uncaughtError: NotFoundError: Failed to execute 'removeChild' on 'Node': The node to be removed is not a child of this node.
+[00:15:49.424] Server  LOG     ✓ Compiled in 56ms
+[00:15:49.516] Browser ERROR   unhandledRejection: Error: No link element found for chunk /_next/static/chunks/Desktop_TrashVerseWeb-updated_styles_globals_11e78647.css
+[00:15:52.981] Server  LOG     ✓ Compiled in 39ms
+[00:15:57.294] Server  LOG     ✓ Compiled in 45ms
+[00:16:00.025] Server  LOG     ✓ Compiled in 40ms
+[00:16:02.443] Server  LOG     ✓ Compiled in 49ms
+[00:16:06.857] Browser ERROR   Received `%s` for a non-boolean attribute `%s`.
+
+If you want to write it to the DOM, pass a string instead: %s="%s" or %s={value.toString()}. true rounded-full rounded-full true rounded-full
+[00:16:06.857] Browser WARN    Image with src "/images/logo.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[00:16:06.857] Browser WARN    Image with src "/images/science.jpeg" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[00:16:06.857] Browser WARN    Image with src "/images/starich.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[00:16:06.857] Browser WARN    Image with src "/images/ighub.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[00:16:45.834] Server  LOG     ✓ Compiled in 45ms
+[00:16:48.176] Server  LOG     ✓ Compiled in 59ms
+[00:16:51.664] Server  LOG     ✓ Compiled in 39ms
+[00:17:50.567] Server  LOG     ✓ Compiled in 47ms
+[00:17:59.944] Server  LOG     ✓ Compiled in 39ms
+[00:18:06.240] Server  LOG     ✓ Compiled in 37ms
+[00:18:07.878] Server  LOG     ✓ Compiled in 48ms
+[00:18:10.020] Server  LOG     ✓ Compiled in 37ms
+[00:18:14.568] Server  LOG     ✓ Compiled in 51ms
+[00:18:16.868] Server  LOG     ✓ Compiled in 56ms
+[00:19:15.517] Server  LOG     ✓ Compiled in 38ms
+[00:19:24.781] Server  LOG     ✓ Compiled in 36ms
+[00:19:26.811] Server  LOG     ✓ Compiled in 36ms
+[00:19:35.427] Server  LOG     ✓ Compiled in 31ms
+[00:19:37.065] Server  LOG     ✓ Compiled in 38ms
+[00:19:39.555] Server  LOG     ✓ Compiled in 41ms
+[00:19:58.411] Server  LOG     ✓ Compiled in 36ms
+[00:20:02.644] Server  LOG     ✓ Compiled in 39ms
+[00:20:04.299] Server  LOG     ✓ Compiled in 54ms
+[00:20:13.588] Server  LOG     ✓ Compiled in 39ms
+[00:20:22.547] Server  LOG     ✓ Compiled in 35ms
+[00:20:31.610] Server  LOG     ✓ Compiled in 32ms
+[00:20:32.858] Server  LOG     ✓ Compiled in 34ms
+[00:20:36.525] Server  LOG     ✓ Compiled in 40ms
+[00:20:39.248] Server  LOG     ✓ Compiled in 50ms
+[00:20:42.902] Server  LOG     ✓ Compiled in 30ms
+[00:20:44.604] Server  LOG     ✓ Compiled in 36ms
+[00:21:33.343] Server  LOG     ✓ Compiled in 36ms
+[00:21:37.430] Server  LOG     ✓ Compiled in 51ms
+[00:21:39.840] Server  LOG     ✓ Compiled in 35ms
+[00:21:41.343] Server  LOG     ✓ Compiled in 39ms
+[00:21:44.436] Server  LOG     ✓ Compiled in 38ms
+[00:21:46.706] Server  LOG     ✓ Compiled in 43ms
+[00:21:50.348] Server  LOG     ✓ Compiled in 42ms
+[00:21:52.415] Server  LOG     ✓ Compiled in 48ms
+[00:21:54.613] Server  LOG     ✓ Compiled in 34ms
+[00:21:56.645] Server  LOG     ✓ Compiled in 39ms
+[00:22:00.310] Server  LOG     ✓ Compiled in 35ms
+[00:22:01.977] Server  LOG     ✓ Compiled in 44ms
+[00:22:03.392] Server  LOG     ✓ Compiled in 35ms
+[00:22:06.092] Server  LOG     ✓ Compiled in 34ms
+[00:23:47.033] Server  LOG     ✓ Compiled in 112ms
+[00:23:47.139] Browser ERROR   ./Desktop/TrashVerseWeb-updated/components/ContactUs.js:62:20
+Parsing ecmascript source code failed
+  60 |               </li>
+  61 |             </ul>
+> 62 |           </divcon>
+     |                    ^
+> 63 |
+     | ^
+> 64 |           {/* Contact Info */}
+     | ^^^^^^^^^^^
+  65 |           <divcon>
+  66 |             <divcop1>
+  67 |             <h4 className="font-semibold text-gray-900 mb-4 text-sm tracking-wide mb-5 mt-4">
+
+Expected '</', got 'jsx text'
+
+Import traces:
+  Browser:
+    ./Desktop/TrashVerseWeb-updated/components/ContactUs.js
+    ./Desktop/TrashVerseWeb-updated/pages/index.js
+
+  SSR:
+    ./Desktop/TrashVerseWeb-updated/components/ContactUs.js
+    ./Desktop/TrashVerseWeb-updated/pages/index.js
+[00:23:49.749] Server  LOG     ✓ Compiled in 87ms
+[00:23:49.783] Browser ERROR   The tag <%s> is unrecognized in this browser. If you meant to render a React component, start its name with an uppercase letter. divcop1
+[00:23:49.783] Browser ERROR   The tag <%s> is unrecognized in this browser. If you meant to render a React component, start its name with an uppercase letter. divcons
+[00:24:13.426] Browser ERROR   Received `%s` for a non-boolean attribute `%s`.
+
+If you want to write it to the DOM, pass a string instead: %s="%s" or %s={value.toString()}. true rounded-full rounded-full true rounded-full
+[00:24:13.426] Browser WARN    Image with src "/images/logo.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[00:24:13.427] Browser WARN    Image with src "/images/science.jpeg" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[00:24:13.427] Browser WARN    Image with src "/images/starich.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[00:24:13.427] Browser WARN    Image with src "/images/ighub.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[00:25:06.012] Browser ERROR   Received `%s` for a non-boolean attribute `%s`.
+
+If you want to write it to the DOM, pass a string instead: %s="%s" or %s={value.toString()}. true rounded-full rounded-full true rounded-full
+[00:25:06.012] Browser WARN    Image with src "/images/logo.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[00:25:06.012] Browser WARN    Image with src "/images/starich.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[00:25:06.012] Browser WARN    Image with src "/images/ighub.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[00:25:06.012] Browser WARN    Image with src "/images/science.jpeg" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[00:25:50.734] Server  LOG     ✓ Compiled in 41ms
+[00:27:36.293] Server  LOG     ✓ Compiled in 43ms
+[00:27:59.492] Server  LOG     ✓ Compiled in 111ms
+[00:28:10.159] Server  LOG     ✓ Compiled in 128ms
+[00:28:12.353] Server  LOG     ✓ Compiled in 141ms
+[00:28:14.473] Server  LOG     ✓ Compiled in 97ms
+[00:28:14.589] Browser ERROR   ./Desktop/TrashVerseWeb-updated/styles/globals.css
+Error evaluating Node.js code
+CssSyntaxError: C:\Users\DELL\Desktop\TrashVerseWeb-updated\styles\globals.css:201:3: Unknown word dis
+    [at Input.error (turbopack:///[project]/Desktop/TrashVerseWeb-updated/node_modules/postcss/lib/input.js:135:16)]
+    [at Parser.unknownWord (turbopack:///[project]/Desktop/TrashVerseWeb-updated/node_modules/postcss/lib/parser.js:595:22)]
+    [at Parser.other (turbopack:///[project]/Desktop/TrashVerseWeb-updated/node_modules/postcss/lib/parser.js:437:12)]
+    [at Parser.parse (turbopack:///[project]/Desktop/TrashVerseWeb-updated/node_modules/postcss/lib/parser.js:472:16)]
+    [at parse (turbopack:///[project]/Desktop/TrashVerseWeb-updated/node_modules/postcss/lib/parse.js:11:12)]
+    [at new LazyResult (turbopack:///[project]/Desktop/TrashVerseWeb-updated/node_modules/postcss/lib/lazy-result.js:165:16)]
+    [at Processor.process (turbopack:///[project]/Desktop/TrashVerseWeb-updated/node_modules/postcss/lib/processor.js:53:14)]
+    [at transform (turbopack:///[turbopack-node]/transforms/postcss.ts:70:51)]
+    [at run (turbopack:///[turbopack-node]/ipc/evaluate.ts:92:29)]
+    [at run (turbopack:///[turbopack-node]/ipc/evaluate.ts:115:11)]
+
+Import trace:
+  Browser:
+    ./Desktop/TrashVerseWeb-updated/styles/globals.css
+    ./Desktop/TrashVerseWeb-updated/pages/_app.js
+[00:28:15.940] Server  LOG     ✓ Compiled in 512ms
+[00:28:25.028] Server  LOG     ✓ Compiled in 119ms
+[00:28:25.134] Browser ERROR   ./Desktop/TrashVerseWeb-updated/styles/globals.css
+Error evaluating Node.js code
+CssSyntaxError: C:\Users\DELL\Desktop\TrashVerseWeb-updated\styles\globals.css:202:3: Unknown word align
+    [at Input.error (turbopack:///[project]/Desktop/TrashVerseWeb-updated/node_modules/postcss/lib/input.js:135:16)]
+    [at Parser.unknownWord (turbopack:///[project]/Desktop/TrashVerseWeb-updated/node_modules/postcss/lib/parser.js:595:22)]
+    [at Parser.other (turbopack:///[project]/Desktop/TrashVerseWeb-updated/node_modules/postcss/lib/parser.js:437:12)]
+    [at Parser.parse (turbopack:///[project]/Desktop/TrashVerseWeb-updated/node_modules/postcss/lib/parser.js:472:16)]
+    [at parse (turbopack:///[project]/Desktop/TrashVerseWeb-updated/node_modules/postcss/lib/parse.js:11:12)]
+    [at new LazyResult (turbopack:///[project]/Desktop/TrashVerseWeb-updated/node_modules/postcss/lib/lazy-result.js:165:16)]
+    [at Processor.process (turbopack:///[project]/Desktop/TrashVerseWeb-updated/node_modules/postcss/lib/processor.js:53:14)]
+    [at transform (turbopack:///[turbopack-node]/transforms/postcss.ts:70:51)]
+    [at run (turbopack:///[turbopack-node]/ipc/evaluate.ts:92:29)]
+    [at run (turbopack:///[turbopack-node]/ipc/evaluate.ts:115:11)]
+
+Import trace:
+  Browser:
+    ./Desktop/TrashVerseWeb-updated/styles/globals.css
+    ./Desktop/TrashVerseWeb-updated/pages/_app.js
+[00:28:30.360] Server  LOG     ✓ Compiled in 471ms
+[00:28:32.023] Server  LOG     ✓ Compiled in 99ms
+[00:28:52.393] Server  LOG     ✓ Compiled in 138ms
+[00:29:30.702] Server  LOG     ✓ Compiled in 152ms
+[00:29:30.822] Browser ERROR   ./Desktop/TrashVerseWeb-updated/styles/globals.css
+Error evaluating Node.js code
+CssSyntaxError: C:\Users\DELL\Desktop\TrashVerseWeb-updated\styles\globals.css:202:3: Unknown word margi
+    [at Input.error (turbopack:///[project]/Desktop/TrashVerseWeb-updated/node_modules/postcss/lib/input.js:135:16)]
+    [at Parser.unknownWord (turbopack:///[project]/Desktop/TrashVerseWeb-updated/node_modules/postcss/lib/parser.js:595:22)]
+    [at Parser.other (turbopack:///[project]/Desktop/TrashVerseWeb-updated/node_modules/postcss/lib/parser.js:437:12)]
+    [at Parser.parse (turbopack:///[project]/Desktop/TrashVerseWeb-updated/node_modules/postcss/lib/parser.js:472:16)]
+    [at parse (turbopack:///[project]/Desktop/TrashVerseWeb-updated/node_modules/postcss/lib/parse.js:11:12)]
+    [at new LazyResult (turbopack:///[project]/Desktop/TrashVerseWeb-updated/node_modules/postcss/lib/lazy-result.js:165:16)]
+    [at Processor.process (turbopack:///[project]/Desktop/TrashVerseWeb-updated/node_modules/postcss/lib/processor.js:53:14)]
+    [at transform (turbopack:///[turbopack-node]/transforms/postcss.ts:70:51)]
+    [at run (turbopack:///[turbopack-node]/ipc/evaluate.ts:92:29)]
+    [at run (turbopack:///[turbopack-node]/ipc/evaluate.ts:115:11)]
+
+Import trace:
+  Browser:
+    ./Desktop/TrashVerseWeb-updated/styles/globals.css
+    ./Desktop/TrashVerseWeb-updated/pages/_app.js
+[00:29:33.776] Server  LOG     ✓ Compiled in 450ms
+[00:29:36.938] Server  LOG     ✓ Compiled in 105ms
+[00:29:51.803] Server  LOG     ✓ Compiled in 128ms
+[00:30:10.809] Server  LOG     ✓ Compiled in 101ms
+[00:30:10.914] Browser ERROR   ./Desktop/TrashVerseWeb-updated/styles/globals.css
+Error evaluating Node.js code
+CssSyntaxError: C:\Users\DELL\Desktop\TrashVerseWeb-updated\styles\globals.css:203:3: Unknown word margin-top
+    [at Input.error (turbopack:///[project]/Desktop/TrashVerseWeb-updated/node_modules/postcss/lib/input.js:135:16)]
+    [at Parser.unknownWord (turbopack:///[project]/Desktop/TrashVerseWeb-updated/node_modules/postcss/lib/parser.js:595:22)]
+    [at Parser.other (turbopack:///[project]/Desktop/TrashVerseWeb-updated/node_modules/postcss/lib/parser.js:437:12)]
+    [at Parser.parse (turbopack:///[project]/Desktop/TrashVerseWeb-updated/node_modules/postcss/lib/parser.js:472:16)]
+    [at parse (turbopack:///[project]/Desktop/TrashVerseWeb-updated/node_modules/postcss/lib/parse.js:11:12)]
+    [at new LazyResult (turbopack:///[project]/Desktop/TrashVerseWeb-updated/node_modules/postcss/lib/lazy-result.js:165:16)]
+    [at Processor.process (turbopack:///[project]/Desktop/TrashVerseWeb-updated/node_modules/postcss/lib/processor.js:53:14)]
+    [at transform (turbopack:///[turbopack-node]/transforms/postcss.ts:70:51)]
+    [at run (turbopack:///[turbopack-node]/ipc/evaluate.ts:92:29)]
+    [at run (turbopack:///[turbopack-node]/ipc/evaluate.ts:115:11)]
+
+Import trace:
+  Browser:
+    ./Desktop/TrashVerseWeb-updated/styles/globals.css
+    ./Desktop/TrashVerseWeb-updated/pages/_app.js
+[00:30:12.695] Server  LOG     ✓ Compiled in 447ms
+[00:30:20.003] Server  LOG     ✓ Compiled in 186ms
+[00:30:21.015] Server  LOG     ✓ Compiled in 111ms
+[00:30:45.273] Server  LOG     ✓ Compiled in 125ms
+[00:30:45.391] Browser ERROR   ./Desktop/TrashVerseWeb-updated/styles/globals.css
+Error evaluating Node.js code
+CssSyntaxError: C:\Users\DELL\Desktop\TrashVerseWeb-updated\styles\globals.css:202:3: Unknown word align-content
+    [at Input.error (turbopack:///[project]/Desktop/TrashVerseWeb-updated/node_modules/postcss/lib/input.js:135:16)]
+    [at Parser.unknownWord (turbopack:///[project]/Desktop/TrashVerseWeb-updated/node_modules/postcss/lib/parser.js:595:22)]
+    [at Parser.decl (turbopack:///[project]/Desktop/TrashVerseWeb-updated/node_modules/postcss/lib/parser.js:236:16)]
+    [at Parser.other (turbopack:///[project]/Desktop/TrashVerseWeb-updated/node_modules/postcss/lib/parser.js:401:18)]
+    [at Parser.parse (turbopack:///[project]/Desktop/TrashVerseWeb-updated/node_modules/postcss/lib/parser.js:472:16)]
+    [at parse (turbopack:///[project]/Desktop/TrashVerseWeb-updated/node_modules/postcss/lib/parse.js:11:12)]
+    [at new LazyResult (turbopack:///[project]/Desktop/TrashVerseWeb-updated/node_modules/postcss/lib/lazy-result.js:165:16)]
+    [at Processor.process (turbopack:///[project]/Desktop/TrashVerseWeb-updated/node_modules/postcss/lib/processor.js:53:14)]
+    [at transform (turbopack:///[turbopack-node]/transforms/postcss.ts:70:51)]
+    [at run (turbopack:///[turbopack-node]/ipc/evaluate.ts:92:29)]
+
+Import trace:
+  Browser:
+    ./Desktop/TrashVerseWeb-updated/styles/globals.css
+    ./Desktop/TrashVerseWeb-updated/pages/_app.js
+[00:30:47.218] Server  LOG     ✓ Compiled in 497ms
+[00:30:55.828] Server  LOG     ✓ Compiled in 128ms
+[00:30:58.477] Server  LOG     ✓ Compiled in 110ms
+[00:31:02.938] Server  LOG     ✓ Compiled in 99ms
+[00:31:07.088] Server  LOG     ✓ Compiled in 120ms
+[00:31:10.424] Server  LOG     ✓ Compiled in 74ms
+[00:31:16.905] Server  LOG     ✓ Compiled in 34ms
+[00:31:17.019] Browser ERROR   ./Desktop/TrashVerseWeb-updated/styles/globals.css
+Error evaluating Node.js code
+CssSyntaxError: C:\Users\DELL\Desktop\TrashVerseWeb-updated\styles\globals.css:202:16: Missed semicolon
+    [at Input.error (turbopack:///[project]/Desktop/TrashVerseWeb-updated/node_modules/postcss/lib/input.js:135:16)]
+    [at Parser.checkMissedSemicolon (turbopack:///[project]/Desktop/TrashVerseWeb-updated/node_modules/postcss/lib/parser.js:138:22)]
+    [at Parser.decl (turbopack:///[project]/Desktop/TrashVerseWeb-updated/node_modules/postcss/lib/parser.js:296:12)]
+    [at Parser.other (turbopack:///[project]/Desktop/TrashVerseWeb-updated/node_modules/postcss/lib/parser.js:401:18)]
+    [at Parser.parse (turbopack:///[project]/Desktop/TrashVerseWeb-updated/node_modules/postcss/lib/parser.js:472:16)]
+    [at parse (turbopack:///[project]/Desktop/TrashVerseWeb-updated/node_modules/postcss/lib/parse.js:11:12)]
+    [at new LazyResult (turbopack:///[project]/Desktop/TrashVerseWeb-updated/node_modules/postcss/lib/lazy-result.js:165:16)]
+    [at Processor.process (turbopack:///[project]/Desktop/TrashVerseWeb-updated/node_modules/postcss/lib/processor.js:53:14)]
+    [at transform (turbopack:///[turbopack-node]/transforms/postcss.ts:70:51)]
+    [at run (turbopack:///[turbopack-node]/ipc/evaluate.ts:92:29)]
+
+Import trace:
+  Browser:
+    ./Desktop/TrashVerseWeb-updated/styles/globals.css
+    ./Desktop/TrashVerseWeb-updated/pages/_app.js
+[00:31:18.938] Browser ERROR   ./Desktop/TrashVerseWeb-updated/styles/globals.css
+Error evaluating Node.js code
+CssSyntaxError: C:\Users\DELL\Desktop\TrashVerseWeb-updated\styles\globals.css:202:3: Unknown word align-content
+    [at Input.error (turbopack:///[project]/Desktop/TrashVerseWeb-updated/node_modules/postcss/lib/input.js:135:16)]
+    [at Parser.unknownWord (turbopack:///[project]/Desktop/TrashVerseWeb-updated/node_modules/postcss/lib/parser.js:595:22)]
+    [at Parser.decl (turbopack:///[project]/Desktop/TrashVerseWeb-updated/node_modules/postcss/lib/parser.js:236:16)]
+    [at Parser.other (turbopack:///[project]/Desktop/TrashVerseWeb-updated/node_modules/postcss/lib/parser.js:401:18)]
+    [at Parser.parse (turbopack:///[project]/Desktop/TrashVerseWeb-updated/node_modules/postcss/lib/parser.js:472:16)]
+    [at parse (turbopack:///[project]/Desktop/TrashVerseWeb-updated/node_modules/postcss/lib/parse.js:11:12)]
+    [at new LazyResult (turbopack:///[project]/Desktop/TrashVerseWeb-updated/node_modules/postcss/lib/lazy-result.js:165:16)]
+    [at Processor.process (turbopack:///[project]/Desktop/TrashVerseWeb-updated/node_modules/postcss/lib/processor.js:53:14)]
+    [at transform (turbopack:///[turbopack-node]/transforms/postcss.ts:70:51)]
+    [at run (turbopack:///[turbopack-node]/ipc/evaluate.ts:92:29)]
+
+Import trace:
+  Browser:
+    ./Desktop/TrashVerseWeb-updated/styles/globals.css
+    ./Desktop/TrashVerseWeb-updated/pages/_app.js
+[00:31:19.936] Browser ERROR   ./Desktop/TrashVerseWeb-updated/styles/globals.css
+Error evaluating Node.js code
+CssSyntaxError: C:\Users\DELL\Desktop\TrashVerseWeb-updated\styles\globals.css:202:16: Missed semicolon
+    [at Input.error (turbopack:///[project]/Desktop/TrashVerseWeb-updated/node_modules/postcss/lib/input.js:135:16)]
+    [at Parser.checkMissedSemicolon (turbopack:///[project]/Desktop/TrashVerseWeb-updated/node_modules/postcss/lib/parser.js:138:22)]
+    [at Parser.decl (turbopack:///[project]/Desktop/TrashVerseWeb-updated/node_modules/postcss/lib/parser.js:296:12)]
+    [at Parser.other (turbopack:///[project]/Desktop/TrashVerseWeb-updated/node_modules/postcss/lib/parser.js:401:18)]
+    [at Parser.parse (turbopack:///[project]/Desktop/TrashVerseWeb-updated/node_modules/postcss/lib/parser.js:472:16)]
+    [at parse (turbopack:///[project]/Desktop/TrashVerseWeb-updated/node_modules/postcss/lib/parse.js:11:12)]
+    [at new LazyResult (turbopack:///[project]/Desktop/TrashVerseWeb-updated/node_modules/postcss/lib/lazy-result.js:165:16)]
+    [at Processor.process (turbopack:///[project]/Desktop/TrashVerseWeb-updated/node_modules/postcss/lib/processor.js:53:14)]
+    [at transform (turbopack:///[turbopack-node]/transforms/postcss.ts:70:51)]
+    [at run (turbopack:///[turbopack-node]/ipc/evaluate.ts:92:29)]
+
+Import trace:
+  Browser:
+    ./Desktop/TrashVerseWeb-updated/styles/globals.css
+    ./Desktop/TrashVerseWeb-updated/pages/_app.js
+[00:31:24.231] Browser ERROR   ./Desktop/TrashVerseWeb-updated/styles/globals.css
+Error evaluating Node.js code
+CssSyntaxError: C:\Users\DELL\Desktop\TrashVerseWeb-updated\styles\globals.css:201:18: Missed semicolon
+    [at Input.error (turbopack:///[project]/Desktop/TrashVerseWeb-updated/node_modules/postcss/lib/input.js:135:16)]
+    [at Parser.checkMissedSemicolon (turbopack:///[project]/Desktop/TrashVerseWeb-updated/node_modules/postcss/lib/parser.js:138:22)]
+    [at Parser.decl (turbopack:///[project]/Desktop/TrashVerseWeb-updated/node_modules/postcss/lib/parser.js:296:12)]
+    [at Parser.other (turbopack:///[project]/Desktop/TrashVerseWeb-updated/node_modules/postcss/lib/parser.js:401:18)]
+    [at Parser.parse (turbopack:///[project]/Desktop/TrashVerseWeb-updated/node_modules/postcss/lib/parser.js:472:16)]
+    [at parse (turbopack:///[project]/Desktop/TrashVerseWeb-updated/node_modules/postcss/lib/parse.js:11:12)]
+    [at new LazyResult (turbopack:///[project]/Desktop/TrashVerseWeb-updated/node_modules/postcss/lib/lazy-result.js:165:16)]
+    [at Processor.process (turbopack:///[project]/Desktop/TrashVerseWeb-updated/node_modules/postcss/lib/processor.js:53:14)]
+    [at transform (turbopack:///[turbopack-node]/transforms/postcss.ts:70:51)]
+    [at run (turbopack:///[turbopack-node]/ipc/evaluate.ts:92:29)]
+
+Import trace:
+  Browser:
+    ./Desktop/TrashVerseWeb-updated/styles/globals.css
+    ./Desktop/TrashVerseWeb-updated/pages/_app.js
+[00:31:25.973] Server  LOG     ✓ Compiled in 413ms
+[00:31:49.383] Server  LOG     ✓ Compiled in 138ms
+[00:31:52.992] Server  LOG     ✓ Compiled in 113ms
+[00:32:05.579] Server  LOG     ✓ Compiled in 99ms
+[00:32:16.282] Server  LOG     ✓ Compiled in 99ms
+[00:32:16.390] Browser ERROR   ./Desktop/TrashVerseWeb-updated/styles/globals.css
+Error evaluating Node.js code
+CssSyntaxError: C:\Users\DELL\Desktop\TrashVerseWeb-updated\styles\globals.css:204:20: Unknown word %
+    [at Input.error (turbopack:///[project]/Desktop/TrashVerseWeb-updated/node_modules/postcss/lib/input.js:135:16)]
+    [at Parser.unknownWord (turbopack:///[project]/Desktop/TrashVerseWeb-updated/node_modules/postcss/lib/parser.js:595:22)]
+    [at Parser.other (turbopack:///[project]/Desktop/TrashVerseWeb-updated/node_modules/postcss/lib/parser.js:437:12)]
+    [at Parser.parse (turbopack:///[project]/Desktop/TrashVerseWeb-updated/node_modules/postcss/lib/parser.js:472:16)]
+    [at parse (turbopack:///[project]/Desktop/TrashVerseWeb-updated/node_modules/postcss/lib/parse.js:11:12)]
+    [at new LazyResult (turbopack:///[project]/Desktop/TrashVerseWeb-updated/node_modules/postcss/lib/lazy-result.js:165:16)]
+    [at Processor.process (turbopack:///[project]/Desktop/TrashVerseWeb-updated/node_modules/postcss/lib/processor.js:53:14)]
+    [at transform (turbopack:///[turbopack-node]/transforms/postcss.ts:70:51)]
+    [at run (turbopack:///[turbopack-node]/ipc/evaluate.ts:92:29)]
+    [at run (turbopack:///[turbopack-node]/ipc/evaluate.ts:115:11)]
+
+Import trace:
+  Browser:
+    ./Desktop/TrashVerseWeb-updated/styles/globals.css
+    ./Desktop/TrashVerseWeb-updated/pages/_app.js
+[00:32:19.584] Server  LOG     ✓ Compiled in 453ms
+[00:32:34.241] Server  LOG     ✓ Compiled in 115ms
+[00:32:34.345] Browser ERROR   ./Desktop/TrashVerseWeb-updated/styles/globals.css
+Error evaluating Node.js code
+CssSyntaxError: C:\Users\DELL\Desktop\TrashVerseWeb-updated\styles\globals.css:204:3: Unknown word paadi
+    [at Input.error (turbopack:///[project]/Desktop/TrashVerseWeb-updated/node_modules/postcss/lib/input.js:135:16)]
+    [at Parser.unknownWord (turbopack:///[project]/Desktop/TrashVerseWeb-updated/node_modules/postcss/lib/parser.js:595:22)]
+    [at Parser.other (turbopack:///[project]/Desktop/TrashVerseWeb-updated/node_modules/postcss/lib/parser.js:437:12)]
+    [at Parser.parse (turbopack:///[project]/Desktop/TrashVerseWeb-updated/node_modules/postcss/lib/parser.js:472:16)]
+    [at parse (turbopack:///[project]/Desktop/TrashVerseWeb-updated/node_modules/postcss/lib/parse.js:11:12)]
+    [at new LazyResult (turbopack:///[project]/Desktop/TrashVerseWeb-updated/node_modules/postcss/lib/lazy-result.js:165:16)]
+    [at Processor.process (turbopack:///[project]/Desktop/TrashVerseWeb-updated/node_modules/postcss/lib/processor.js:53:14)]
+    [at transform (turbopack:///[turbopack-node]/transforms/postcss.ts:70:51)]
+    [at run (turbopack:///[turbopack-node]/ipc/evaluate.ts:92:29)]
+    [at run (turbopack:///[turbopack-node]/ipc/evaluate.ts:115:11)]
+
+Import trace:
+  Browser:
+    ./Desktop/TrashVerseWeb-updated/styles/globals.css
+    ./Desktop/TrashVerseWeb-updated/pages/_app.js
+[00:32:38.676] Browser ERROR   ./Desktop/TrashVerseWeb-updated/styles/globals.css
+Error evaluating Node.js code
+CssSyntaxError: C:\Users\DELL\Desktop\TrashVerseWeb-updated\styles\globals.css:204:3: Unknown word padding
+    [at Input.error (turbopack:///[project]/Desktop/TrashVerseWeb-updated/node_modules/postcss/lib/input.js:135:16)]
+    [at Parser.unknownWord (turbopack:///[project]/Desktop/TrashVerseWeb-updated/node_modules/postcss/lib/parser.js:595:22)]
+    [at Parser.other (turbopack:///[project]/Desktop/TrashVerseWeb-updated/node_modules/postcss/lib/parser.js:437:12)]
+    [at Parser.parse (turbopack:///[project]/Desktop/TrashVerseWeb-updated/node_modules/postcss/lib/parser.js:472:16)]
+    [at parse (turbopack:///[project]/Desktop/TrashVerseWeb-updated/node_modules/postcss/lib/parse.js:11:12)]
+    [at new LazyResult (turbopack:///[project]/Desktop/TrashVerseWeb-updated/node_modules/postcss/lib/lazy-result.js:165:16)]
+    [at Processor.process (turbopack:///[project]/Desktop/TrashVerseWeb-updated/node_modules/postcss/lib/processor.js:53:14)]
+    [at transform (turbopack:///[turbopack-node]/transforms/postcss.ts:70:51)]
+    [at run (turbopack:///[turbopack-node]/ipc/evaluate.ts:92:29)]
+    [at run (turbopack:///[turbopack-node]/ipc/evaluate.ts:115:11)]
+
+Import trace:
+  Browser:
+    ./Desktop/TrashVerseWeb-updated/styles/globals.css
+    ./Desktop/TrashVerseWeb-updated/pages/_app.js
+[00:32:42.309] Server  LOG     ✓ Compiled in 437ms
+[00:32:45.332] Server  LOG     ✓ Compiled in 108ms
+[00:32:55.104] Server  LOG     ✓ Compiled in 172ms
+[00:32:56.318] Server  LOG     ✓ Compiled in 90ms
+[00:33:06.502] Server  LOG     ✓ Compiled in 122ms
+[00:33:11.986] Server  LOG     ✓ Compiled in 132ms
+[00:33:16.106] Server  LOG     ✓ Compiled in 174ms
+[00:34:04.259] Server  LOG     ✓ Compiled in 100ms
+[00:34:15.458] Server  LOG     ✓ Compiled in 33ms
+[00:34:15.569] Browser ERROR   ./Desktop/TrashVerseWeb-updated/styles/globals.css
+Error evaluating Node.js code
+CssSyntaxError: C:\Users\DELL\Desktop\TrashVerseWeb-updated\styles\globals.css:206:3: Unknown word align
+    [at Input.error (turbopack:///[project]/Desktop/TrashVerseWeb-updated/node_modules/postcss/lib/input.js:135:16)]
+    [at Parser.unknownWord (turbopack:///[project]/Desktop/TrashVerseWeb-updated/node_modules/postcss/lib/parser.js:595:22)]
+    [at Parser.other (turbopack:///[project]/Desktop/TrashVerseWeb-updated/node_modules/postcss/lib/parser.js:437:12)]
+    [at Parser.parse (turbopack:///[project]/Desktop/TrashVerseWeb-updated/node_modules/postcss/lib/parser.js:472:16)]
+    [at parse (turbopack:///[project]/Desktop/TrashVerseWeb-updated/node_modules/postcss/lib/parse.js:11:12)]
+    [at new LazyResult (turbopack:///[project]/Desktop/TrashVerseWeb-updated/node_modules/postcss/lib/lazy-result.js:165:16)]
+    [at Processor.process (turbopack:///[project]/Desktop/TrashVerseWeb-updated/node_modules/postcss/lib/processor.js:53:14)]
+    [at transform (turbopack:///[turbopack-node]/transforms/postcss.ts:70:51)]
+    [at run (turbopack:///[turbopack-node]/ipc/evaluate.ts:92:29)]
+    [at run (turbopack:///[turbopack-node]/ipc/evaluate.ts:115:11)]
+
+Import trace:
+  Browser:
+    ./Desktop/TrashVerseWeb-updated/styles/globals.css
+    ./Desktop/TrashVerseWeb-updated/pages/_app.js
+[00:34:17.174] Server  LOG     ✓ Compiled in 513ms
+[00:34:31.064] Server  LOG     ✓ Compiled in 139ms
+[00:34:37.821] Server  LOG     ✓ Compiled in 124ms
+[00:35:22.821] Server  LOG     ✓ Compiled in 112ms
+[00:35:22.936] Browser ERROR   ./Desktop/TrashVerseWeb-updated/styles/globals.css
+Error evaluating Node.js code
+CssSyntaxError: C:\Users\DELL\Desktop\TrashVerseWeb-updated\styles\globals.css:193:3: Unknown word align
+    [at Input.error (turbopack:///[project]/Desktop/TrashVerseWeb-updated/node_modules/postcss/lib/input.js:135:16)]
+    [at Parser.unknownWord (turbopack:///[project]/Desktop/TrashVerseWeb-updated/node_modules/postcss/lib/parser.js:595:22)]
+    [at Parser.other (turbopack:///[project]/Desktop/TrashVerseWeb-updated/node_modules/postcss/lib/parser.js:437:12)]
+    [at Parser.parse (turbopack:///[project]/Desktop/TrashVerseWeb-updated/node_modules/postcss/lib/parser.js:472:16)]
+    [at parse (turbopack:///[project]/Desktop/TrashVerseWeb-updated/node_modules/postcss/lib/parse.js:11:12)]
+    [at new LazyResult (turbopack:///[project]/Desktop/TrashVerseWeb-updated/node_modules/postcss/lib/lazy-result.js:165:16)]
+    [at Processor.process (turbopack:///[project]/Desktop/TrashVerseWeb-updated/node_modules/postcss/lib/processor.js:53:14)]
+    [at transform (turbopack:///[turbopack-node]/transforms/postcss.ts:70:51)]
+    [at run (turbopack:///[turbopack-node]/ipc/evaluate.ts:92:29)]
+    [at run (turbopack:///[turbopack-node]/ipc/evaluate.ts:115:11)]
+
+Import trace:
+  Browser:
+    ./Desktop/TrashVerseWeb-updated/styles/globals.css
+    ./Desktop/TrashVerseWeb-updated/pages/_app.js
+[00:35:27.363] Server  LOG     ✓ Compiled in 444ms
+[00:36:08.968] Server  LOG     ✓ Compiled in 68ms
+[00:36:09.079] Browser ERROR   ./Desktop/TrashVerseWeb-updated/components/ContactUs.js:47:23
+Parsing ecmascript source code failed
+  45 |               SPONSORS
+  46 |             </h4>
+> 47 |             </divcop1>
+     |                       ^
+> 48 |             <ul className="space-y-4 text-black text-sm">
+     | ^^^^^^^^^^^^^
+  49 |               <li className="hover:text-green-700 cursor-pointer flex items-center rounded-full gap-2 ">
+  50 |                 <Image src="/images/science.jpeg" width={30} height={5} alt="Abia State Ministry of Science and Technology" />
+  51 |                 Abia State Ministry of Science and Technology
+
+Expected '</', got 'jsx text'
+
+Import traces:
+  Browser:
+    ./Desktop/TrashVerseWeb-updated/components/ContactUs.js
+    ./Desktop/TrashVerseWeb-updated/pages/index.js
+
+  SSR:
+    ./Desktop/TrashVerseWeb-updated/components/ContactUs.js
+    ./Desktop/TrashVerseWeb-updated/pages/index.js
+[00:36:12.045] Server  LOG     ✓ Compiled in 92ms
+[00:36:12.059] Browser ERROR   The tag <%s> is unrecognized in this browser. If you meant to render a React component, start its name with an uppercase letter. divcop2
+[00:36:47.621] Server  LOG     ✓ Compiled in 124ms
+[00:36:49.608] Server  LOG     ✓ Compiled in 133ms
+[00:36:53.471] Server  LOG     ✓ Compiled in 109ms
+[00:36:53.574] Browser ERROR   ./Desktop/TrashVerseWeb-updated/styles/globals.css
+Error evaluating Node.js code
+CssSyntaxError: C:\Users\DELL\Desktop\TrashVerseWeb-updated\styles\globals.css:214:3: Unknown word dis
+    [at Input.error (turbopack:///[project]/Desktop/TrashVerseWeb-updated/node_modules/postcss/lib/input.js:135:16)]
+    [at Parser.unknownWord (turbopack:///[project]/Desktop/TrashVerseWeb-updated/node_modules/postcss/lib/parser.js:595:22)]
+    [at Parser.other (turbopack:///[project]/Desktop/TrashVerseWeb-updated/node_modules/postcss/lib/parser.js:437:12)]
+    [at Parser.parse (turbopack:///[project]/Desktop/TrashVerseWeb-updated/node_modules/postcss/lib/parser.js:472:16)]
+    [at parse (turbopack:///[project]/Desktop/TrashVerseWeb-updated/node_modules/postcss/lib/parse.js:11:12)]
+    [at new LazyResult (turbopack:///[project]/Desktop/TrashVerseWeb-updated/node_modules/postcss/lib/lazy-result.js:165:16)]
+    [at Processor.process (turbopack:///[project]/Desktop/TrashVerseWeb-updated/node_modules/postcss/lib/processor.js:53:14)]
+    [at transform (turbopack:///[turbopack-node]/transforms/postcss.ts:70:51)]
+    [at run (turbopack:///[turbopack-node]/ipc/evaluate.ts:92:29)]
+    [at run (turbopack:///[turbopack-node]/ipc/evaluate.ts:115:11)]
+
+Import trace:
+  Browser:
+    ./Desktop/TrashVerseWeb-updated/styles/globals.css
+    ./Desktop/TrashVerseWeb-updated/pages/_app.js
+[00:36:55.704] Server  LOG     ✓ Compiled in 588ms
+[00:36:57.224] Server  LOG     ✓ Compiled in 105ms
+[00:37:11.458] Server  LOG     ✓ Compiled in 122ms
+[00:37:11.560] Browser ERROR   ./Desktop/TrashVerseWeb-updated/styles/globals.css
+Error evaluating Node.js code
+CssSyntaxError: C:\Users\DELL\Desktop\TrashVerseWeb-updated\styles\globals.css:215:3: Unknown word align
+    [at Input.error (turbopack:///[project]/Desktop/TrashVerseWeb-updated/node_modules/postcss/lib/input.js:135:16)]
+    [at Parser.unknownWord (turbopack:///[project]/Desktop/TrashVerseWeb-updated/node_modules/postcss/lib/parser.js:595:22)]
+    [at Parser.other (turbopack:///[project]/Desktop/TrashVerseWeb-updated/node_modules/postcss/lib/parser.js:437:12)]
+    [at Parser.parse (turbopack:///[project]/Desktop/TrashVerseWeb-updated/node_modules/postcss/lib/parser.js:472:16)]
+    [at parse (turbopack:///[project]/Desktop/TrashVerseWeb-updated/node_modules/postcss/lib/parse.js:11:12)]
+    [at new LazyResult (turbopack:///[project]/Desktop/TrashVerseWeb-updated/node_modules/postcss/lib/lazy-result.js:165:16)]
+    [at Processor.process (turbopack:///[project]/Desktop/TrashVerseWeb-updated/node_modules/postcss/lib/processor.js:53:14)]
+    [at transform (turbopack:///[turbopack-node]/transforms/postcss.ts:70:51)]
+    [at run (turbopack:///[turbopack-node]/ipc/evaluate.ts:92:29)]
+    [at run (turbopack:///[turbopack-node]/ipc/evaluate.ts:115:11)]
+
+Import trace:
+  Browser:
+    ./Desktop/TrashVerseWeb-updated/styles/globals.css
+    ./Desktop/TrashVerseWeb-updated/pages/_app.js
+[00:37:13.369] Server  LOG     ✓ Compiled in 534ms
+[00:37:14.734] Server  LOG     ✓ Compiled in 107ms
+[00:37:40.845] Server  LOG     ✓ Compiled in 126ms
+[00:37:40.962] Browser ERROR   ./Desktop/TrashVerseWeb-updated/styles/globals.css
+Error evaluating Node.js code
+CssSyntaxError: C:\Users\DELL\Desktop\TrashVerseWeb-updated\styles\globals.css:216:3: Unknown word mar
+    [at Input.error (turbopack:///[project]/Desktop/TrashVerseWeb-updated/node_modules/postcss/lib/input.js:135:16)]
+    [at Parser.unknownWord (turbopack:///[project]/Desktop/TrashVerseWeb-updated/node_modules/postcss/lib/parser.js:595:22)]
+    [at Parser.other (turbopack:///[project]/Desktop/TrashVerseWeb-updated/node_modules/postcss/lib/parser.js:437:12)]
+    [at Parser.parse (turbopack:///[project]/Desktop/TrashVerseWeb-updated/node_modules/postcss/lib/parser.js:472:16)]
+    [at parse (turbopack:///[project]/Desktop/TrashVerseWeb-updated/node_modules/postcss/lib/parse.js:11:12)]
+    [at new LazyResult (turbopack:///[project]/Desktop/TrashVerseWeb-updated/node_modules/postcss/lib/lazy-result.js:165:16)]
+    [at Processor.process (turbopack:///[project]/Desktop/TrashVerseWeb-updated/node_modules/postcss/lib/processor.js:53:14)]
+    [at transform (turbopack:///[turbopack-node]/transforms/postcss.ts:70:51)]
+    [at run (turbopack:///[turbopack-node]/ipc/evaluate.ts:92:29)]
+    [at run (turbopack:///[turbopack-node]/ipc/evaluate.ts:115:11)]
+
+Import trace:
+  Browser:
+    ./Desktop/TrashVerseWeb-updated/styles/globals.css
+    ./Desktop/TrashVerseWeb-updated/pages/_app.js
+[00:37:44.104] Server  LOG     ✓ Compiled in 561ms
+[00:37:49.287] Server  LOG     ✓ Compiled in 115ms
+[00:37:55.195] Server  LOG     ✓ Compiled in 100ms
+[00:38:08.894] Server  LOG     ✓ Compiled in 129ms
+[00:38:13.634] Server  LOG     ✓ Compiled in 125ms
+[00:38:16.787] Server  LOG     ✓ Compiled in 110ms
+[00:38:25.203] Server  LOG     ✓ Compiled in 30ms
+[00:38:25.307] Browser ERROR   ./Desktop/TrashVerseWeb-updated/styles/globals.css
+Error evaluating Node.js code
+CssSyntaxError: C:\Users\DELL\Desktop\TrashVerseWeb-updated\styles\globals.css:217:3: Unknown word margi
+    [at Input.error (turbopack:///[project]/Desktop/TrashVerseWeb-updated/node_modules/postcss/lib/input.js:135:16)]
+    [at Parser.unknownWord (turbopack:///[project]/Desktop/TrashVerseWeb-updated/node_modules/postcss/lib/parser.js:595:22)]
+    [at Parser.other (turbopack:///[project]/Desktop/TrashVerseWeb-updated/node_modules/postcss/lib/parser.js:437:12)]
+    [at Parser.parse (turbopack:///[project]/Desktop/TrashVerseWeb-updated/node_modules/postcss/lib/parser.js:472:16)]
+    [at parse (turbopack:///[project]/Desktop/TrashVerseWeb-updated/node_modules/postcss/lib/parse.js:11:12)]
+    [at new LazyResult (turbopack:///[project]/Desktop/TrashVerseWeb-updated/node_modules/postcss/lib/lazy-result.js:165:16)]
+    [at Processor.process (turbopack:///[project]/Desktop/TrashVerseWeb-updated/node_modules/postcss/lib/processor.js:53:14)]
+    [at transform (turbopack:///[turbopack-node]/transforms/postcss.ts:70:51)]
+    [at run (turbopack:///[turbopack-node]/ipc/evaluate.ts:92:29)]
+    [at run (turbopack:///[turbopack-node]/ipc/evaluate.ts:115:11)]
+
+Import trace:
+  Browser:
+    ./Desktop/TrashVerseWeb-updated/styles/globals.css
+    ./Desktop/TrashVerseWeb-updated/pages/_app.js
+[00:38:27.381] Server  LOG     ✓ Compiled in 600ms
+[00:38:32.191] Server  LOG     ✓ Compiled in 128ms
+[00:38:44.688] Server  LOG     ✓ Compiled in 102ms
+[00:38:53.188] Server  LOG     ✓ Compiled in 113ms
+[00:39:52.152] Browser ERROR   Received `%s` for a non-boolean attribute `%s`.
+
+If you want to write it to the DOM, pass a string instead: %s="%s" or %s={value.toString()}. true rounded-full rounded-full true rounded-full
+[00:39:52.152] Browser WARN    Image with src "/images/logo.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[00:39:52.152] Browser WARN    Image with src "/images/science.jpeg" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[00:39:52.152] Browser WARN    Image with src "/images/starich.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[00:39:52.152] Browser WARN    Image with src "/images/ighub.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[00:40:41.246] Browser ERROR   Received `%s` for a non-boolean attribute `%s`.
+
+If you want to write it to the DOM, pass a string instead: %s="%s" or %s={value.toString()}. true rounded-full rounded-full true rounded-full
+[00:40:41.246] Browser WARN    Image with src "/images/logo.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[00:40:41.246] Browser WARN    Image with src "/images/science.jpeg" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[00:40:41.246] Browser WARN    Image with src "/images/starich.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[00:40:41.246] Browser WARN    Image with src "/images/ighub.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[00:40:43.378] Browser ERROR   Received `%s` for a non-boolean attribute `%s`.
+
+If you want to write it to the DOM, pass a string instead: %s="%s" or %s={value.toString()}. true rounded-full rounded-full true rounded-full
+[00:40:43.378] Browser WARN    Image with src "/images/logo.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[00:40:43.378] Browser WARN    Image with src "/images/science.jpeg" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[00:40:43.378] Browser WARN    Image with src "/images/starich.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[00:40:43.378] Browser WARN    Image with src "/images/ighub.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[00:41:41.325] Server  LOG     ✓ Compiled in 42ms
+[00:41:42.611] Server  LOG     ✓ Compiled in 42ms
+[00:41:44.724] Server  LOG     ✓ Compiled in 53ms
+[00:41:46.645] Server  LOG     ✓ Compiled in 38ms
+[00:41:49.772] Server  LOG     ✓ Compiled in 54ms
+[00:41:52.247] Server  LOG     ✓ Compiled in 40ms
+[00:41:59.766] Server  LOG     ✓ Compiled in 77ms
+[00:42:01.640] Server  LOG     ✓ Compiled in 38ms
+[00:42:05.851] Server  LOG     ✓ Compiled in 77ms
+[00:42:05.907] Browser ERROR   unhandledRejection: Error: No link element found for chunk /_next/static/chunks/Desktop_TrashVerseWeb-updated_styles_globals_11e78647.css
+[00:42:15.045] Server  LOG     ✓ Compiled in 38ms
+[00:42:15.102] Browser ERROR   uncaughtError: NotFoundError: Failed to execute 'removeChild' on 'Node': The node to be removed is not a child of this node.
+[00:42:15.102] Browser ERROR   uncaughtError: NotFoundError: Failed to execute 'removeChild' on 'Node': The node to be removed is not a child of this node.
+[00:42:15.102] Browser ERROR   uncaughtError: NotFoundError: Failed to execute 'removeChild' on 'Node': The node to be removed is not a child of this node.
+[00:42:16.683] Server  LOG     ✓ Compiled in 45ms
+[00:43:09.931] Server  LOG     ✓ Compiled in 45ms
+[00:43:15.733] Server  LOG     ✓ Compiled in 40ms
+[00:43:18.736] Server  LOG     ✓ Compiled in 38ms

@@ -952,7 +952,7 @@ var __TURBOPACK__imported__module__$5b$project$5d2f$Desktop$2f$TrashVerseWeb$2d$
 ;
 function CoreSolutions() {
     return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$Desktop$2f$TrashVerseWeb$2d$updated$2f$node_modules$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$client$5d$__$28$ecmascript$29$__["jsxDEV"])("section", {
-        className: "container-x h-200",
+        className: "container-x h-200 w-full bg-white py-16 px-6 md:px-20 max-w-7xl mx-auto",
         children: [
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$Desktop$2f$TrashVerseWeb$2d$updated$2f$node_modules$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                 className: "w-full text-center mb-1",
@@ -1088,7 +1088,7 @@ function CoreSolutions() {
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$Desktop$2f$TrashVerseWeb$2d$updated$2f$node_modules$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
                                 className: "text-[18px] leading-[1.6] text-gray-500",
                                 children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$Desktop$2f$TrashVerseWeb$2d$updated$2f$node_modules$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$client$5d$__$28$ecmascript$29$__["jsxDEV"])("ptext", {
-                                    children: "Earn digital rewards for every kilogram of"
+                                    children: "Earn digital rewards for every kilogram"
                                 }, void 0, false, {
                                     fileName: "[project]/Desktop/TrashVerseWeb-updated/components/CoreSolutions.js",
                                     lineNumber: 41,
@@ -1523,35 +1523,36 @@ var __TURBOPACK__imported__module__$5b$project$5d2f$Desktop$2f$TrashVerseWeb$2d$
 ;
 function ContactUs() {
     return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$Desktop$2f$TrashVerseWeb$2d$updated$2f$node_modules$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$client$5d$__$28$ecmascript$29$__["jsxDEV"])("section", {
-        className: "container-x w-full h-150 bg-white py-16 px-6 md:px-20 max-w-7xl mx-auto justify-center",
+        className: "container-x w-full h-100 bg-white py-16 px-6 md:px-20 max-w-7xl mx-auto",
         children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$Desktop$2f$TrashVerseWeb$2d$updated$2f$node_modules$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-            className: "max-120 h-50 max-auto bg-gray-200 border border-gray-200 rounded-lg p-8 mb-8 md:p-10 lg:p-12 justify-center",
+            className: "max-100 h-50 bg-gray-200 border border-gray-200 rounded-lg p-8 mb-8 md:p-10 lg:p-12",
             children: [
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$Desktop$2f$TrashVerseWeb$2d$updated$2f$node_modules$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                    className: "grid md:grid-cols-3 gap-10 ",
+                    className: "grid md:grid-cols-4 max-md:grid-cols-1 gap-10 items-start",
                     children: [
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$Desktop$2f$TrashVerseWeb$2d$updated$2f$node_modules$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$client$5d$__$28$ecmascript$29$__["jsxDEV"])("divcon", {
                             className: "space-y-4",
                             children: [
-                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$Desktop$2f$TrashVerseWeb$2d$updated$2f$node_modules$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                    className: "flex items-center text-2xl font-bold text-green-600",
+                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$Desktop$2f$TrashVerseWeb$2d$updated$2f$node_modules$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$client$5d$__$28$ecmascript$29$__["jsxDEV"])("divcop", {
+                                    className: "flex items-center text-2xl font-bold text-green-600 ml-5%",
                                     children: [
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$Desktop$2f$TrashVerseWeb$2d$updated$2f$node_modules$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$Desktop$2f$TrashVerseWeb$2d$updated$2f$node_modules$2f$next$2f$image$2e$js__$5b$client$5d$__$28$ecmascript$29$__["default"], {
                                             src: "/images/logo.png",
                                             width: 40,
                                             height: 40,
+                                            "rounded-full": true,
                                             alt: "TrashVerse Logo"
                                         }, void 0, false, {
                                             fileName: "[project]/Desktop/TrashVerseWeb-updated/components/ContactUs.js",
                                             lineNumber: 18,
-                                            columnNumber: 9
+                                            columnNumber: 13
                                         }, this),
                                         "TrashVerse"
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/Desktop/TrashVerseWeb-updated/components/ContactUs.js",
                                     lineNumber: 17,
-                                    columnNumber: 7
+                                    columnNumber: 13
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$Desktop$2f$TrashVerseWeb$2d$updated$2f$node_modules$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
                                     className: "text-gray-600 text-sm leading-relaxed",
@@ -1569,9 +1570,15 @@ function ContactUs() {
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$Desktop$2f$TrashVerseWeb$2d$updated$2f$node_modules$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$client$5d$__$28$ecmascript$29$__["jsxDEV"])("divcon", {
                             children: [
-                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$Desktop$2f$TrashVerseWeb$2d$updated$2f$node_modules$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h4", {
-                                    className: "font-semibold text-gray-900 mb-4 text-sm tracking-wide",
-                                    children: "QUICK LINKS"
+                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$Desktop$2f$TrashVerseWeb$2d$updated$2f$node_modules$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$client$5d$__$28$ecmascript$29$__["jsxDEV"])("divcop1", {
+                                    children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$Desktop$2f$TrashVerseWeb$2d$updated$2f$node_modules$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h4", {
+                                        className: "font-semibold text-gray-900 text-sm",
+                                        children: "QUICK LINKS"
+                                    }, void 0, false, {
+                                        fileName: "[project]/Desktop/TrashVerseWeb-updated/components/ContactUs.js",
+                                        lineNumber: 29,
+                                        columnNumber: 13
+                                    }, this)
                                 }, void 0, false, {
                                     fileName: "[project]/Desktop/TrashVerseWeb-updated/components/ContactUs.js",
                                     lineNumber: 28,
@@ -1587,17 +1594,9 @@ function ContactUs() {
                                                 children: " Privacy Policy"
                                             }, void 0, false, {
                                                 fileName: "[project]/Desktop/TrashVerseWeb-updated/components/ContactUs.js",
-                                                lineNumber: 33,
+                                                lineNumber: 35,
                                                 columnNumber: 17
                                             }, this)
-                                        }, void 0, false, {
-                                            fileName: "[project]/Desktop/TrashVerseWeb-updated/components/ContactUs.js",
-                                            lineNumber: 32,
-                                            columnNumber: 15
-                                        }, this),
-                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$Desktop$2f$TrashVerseWeb$2d$updated$2f$node_modules$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$client$5d$__$28$ecmascript$29$__["jsxDEV"])("li", {
-                                            className: "hover:text-green-700 cursor-pointer",
-                                            children: "Partnerships"
                                         }, void 0, false, {
                                             fileName: "[project]/Desktop/TrashVerseWeb-updated/components/ContactUs.js",
                                             lineNumber: 34,
@@ -1605,16 +1604,24 @@ function ContactUs() {
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$Desktop$2f$TrashVerseWeb$2d$updated$2f$node_modules$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$client$5d$__$28$ecmascript$29$__["jsxDEV"])("li", {
                                             className: "hover:text-green-700 cursor-pointer",
+                                            children: "Partnerships"
+                                        }, void 0, false, {
+                                            fileName: "[project]/Desktop/TrashVerseWeb-updated/components/ContactUs.js",
+                                            lineNumber: 36,
+                                            columnNumber: 15
+                                        }, this),
+                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$Desktop$2f$TrashVerseWeb$2d$updated$2f$node_modules$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$client$5d$__$28$ecmascript$29$__["jsxDEV"])("li", {
+                                            className: "hover:text-green-700 cursor-pointer",
                                             children: "Media Kit"
                                         }, void 0, false, {
                                             fileName: "[project]/Desktop/TrashVerseWeb-updated/components/ContactUs.js",
-                                            lineNumber: 35,
+                                            lineNumber: 37,
                                             columnNumber: 15
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/Desktop/TrashVerseWeb-updated/components/ContactUs.js",
-                                    lineNumber: 31,
+                                    lineNumber: 33,
                                     columnNumber: 13
                                 }, this)
                             ]
@@ -1623,14 +1630,111 @@ function ContactUs() {
                             lineNumber: 27,
                             columnNumber: 11
                         }, this),
-                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$Desktop$2f$TrashVerseWeb$2d$updated$2f$node_modules$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$client$5d$__$28$ecmascript$29$__["jsxDEV"])("divcon", {
+                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$Desktop$2f$TrashVerseWeb$2d$updated$2f$node_modules$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$client$5d$__$28$ecmascript$29$__["jsxDEV"])("divcons", {
                             children: [
-                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$Desktop$2f$TrashVerseWeb$2d$updated$2f$node_modules$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h4", {
-                                    className: "font-semibold text-gray-900 mb-4 text-sm tracking-wide",
-                                    children: "CONTACT US"
+                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$Desktop$2f$TrashVerseWeb$2d$updated$2f$node_modules$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$client$5d$__$28$ecmascript$29$__["jsxDEV"])("divcop2", {
+                                    children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$Desktop$2f$TrashVerseWeb$2d$updated$2f$node_modules$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h4", {
+                                        className: "font-semibold text-gray-900 mb-4 text-sm tracking-wide mb-5 mt-4",
+                                        children: "SPONSORS"
+                                    }, void 0, false, {
+                                        fileName: "[project]/Desktop/TrashVerseWeb-updated/components/ContactUs.js",
+                                        lineNumber: 44,
+                                        columnNumber: 13
+                                    }, this)
                                 }, void 0, false, {
                                     fileName: "[project]/Desktop/TrashVerseWeb-updated/components/ContactUs.js",
-                                    lineNumber: 41,
+                                    lineNumber: 43,
+                                    columnNumber: 15
+                                }, this),
+                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$Desktop$2f$TrashVerseWeb$2d$updated$2f$node_modules$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$client$5d$__$28$ecmascript$29$__["jsxDEV"])("ul", {
+                                    className: "space-y-4 text-black text-sm",
+                                    children: [
+                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$Desktop$2f$TrashVerseWeb$2d$updated$2f$node_modules$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$client$5d$__$28$ecmascript$29$__["jsxDEV"])("li", {
+                                            className: "hover:text-green-700 cursor-pointer flex items-center rounded-full gap-2 ",
+                                            children: [
+                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$Desktop$2f$TrashVerseWeb$2d$updated$2f$node_modules$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$Desktop$2f$TrashVerseWeb$2d$updated$2f$node_modules$2f$next$2f$image$2e$js__$5b$client$5d$__$28$ecmascript$29$__["default"], {
+                                                    src: "/images/science.jpeg",
+                                                    width: 30,
+                                                    height: 5,
+                                                    alt: "Abia State Ministry of Science and Technology"
+                                                }, void 0, false, {
+                                                    fileName: "[project]/Desktop/TrashVerseWeb-updated/components/ContactUs.js",
+                                                    lineNumber: 50,
+                                                    columnNumber: 17
+                                                }, this),
+                                                "Abia State Ministry of Science and Technology"
+                                            ]
+                                        }, void 0, true, {
+                                            fileName: "[project]/Desktop/TrashVerseWeb-updated/components/ContactUs.js",
+                                            lineNumber: 49,
+                                            columnNumber: 15
+                                        }, this),
+                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$Desktop$2f$TrashVerseWeb$2d$updated$2f$node_modules$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$client$5d$__$28$ecmascript$29$__["jsxDEV"])("li", {
+                                            className: "hover:text-green-700 cursor-pointer flex items-center rounded-full gap-2 mb-5 mt-4",
+                                            children: [
+                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$Desktop$2f$TrashVerseWeb$2d$updated$2f$node_modules$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$Desktop$2f$TrashVerseWeb$2d$updated$2f$node_modules$2f$next$2f$image$2e$js__$5b$client$5d$__$28$ecmascript$29$__["default"], {
+                                                    src: "/images/starich.png",
+                                                    width: 30,
+                                                    height: 5,
+                                                    alt: "Starich Recycling Technology Co.LTD"
+                                                }, void 0, false, {
+                                                    fileName: "[project]/Desktop/TrashVerseWeb-updated/components/ContactUs.js",
+                                                    lineNumber: 54,
+                                                    columnNumber: 17
+                                                }, this),
+                                                "Starich Recycling Technology Co.LTD"
+                                            ]
+                                        }, void 0, true, {
+                                            fileName: "[project]/Desktop/TrashVerseWeb-updated/components/ContactUs.js",
+                                            lineNumber: 53,
+                                            columnNumber: 15
+                                        }, this),
+                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$Desktop$2f$TrashVerseWeb$2d$updated$2f$node_modules$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$client$5d$__$28$ecmascript$29$__["jsxDEV"])("li", {
+                                            className: "hover:text-green-700  cursor-pointer flex items-center rounded-full gap-2 ",
+                                            children: [
+                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$Desktop$2f$TrashVerseWeb$2d$updated$2f$node_modules$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$Desktop$2f$TrashVerseWeb$2d$updated$2f$node_modules$2f$next$2f$image$2e$js__$5b$client$5d$__$28$ecmascript$29$__["default"], {
+                                                    src: "/images/ighub.png",
+                                                    width: 35,
+                                                    height: 5,
+                                                    alt: "Innovation Growth Hub (iGHUB)"
+                                                }, void 0, false, {
+                                                    fileName: "[project]/Desktop/TrashVerseWeb-updated/components/ContactUs.js",
+                                                    lineNumber: 58,
+                                                    columnNumber: 17
+                                                }, this),
+                                                "Innovation Growth Hub (iGHUB)"
+                                            ]
+                                        }, void 0, true, {
+                                            fileName: "[project]/Desktop/TrashVerseWeb-updated/components/ContactUs.js",
+                                            lineNumber: 57,
+                                            columnNumber: 15
+                                        }, this)
+                                    ]
+                                }, void 0, true, {
+                                    fileName: "[project]/Desktop/TrashVerseWeb-updated/components/ContactUs.js",
+                                    lineNumber: 48,
+                                    columnNumber: 13
+                                }, this)
+                            ]
+                        }, void 0, true, {
+                            fileName: "[project]/Desktop/TrashVerseWeb-updated/components/ContactUs.js",
+                            lineNumber: 42,
+                            columnNumber: 13
+                        }, this),
+                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$Desktop$2f$TrashVerseWeb$2d$updated$2f$node_modules$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$client$5d$__$28$ecmascript$29$__["jsxDEV"])("divcon", {
+                            children: [
+                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$Desktop$2f$TrashVerseWeb$2d$updated$2f$node_modules$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$client$5d$__$28$ecmascript$29$__["jsxDEV"])("divcop1", {
+                                    children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$Desktop$2f$TrashVerseWeb$2d$updated$2f$node_modules$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h4", {
+                                        className: "font-semibold text-gray-900 mb-4 text-sm tracking-wide mb-5 mt-4",
+                                        children: "CONTACT US"
+                                    }, void 0, false, {
+                                        fileName: "[project]/Desktop/TrashVerseWeb-updated/components/ContactUs.js",
+                                        lineNumber: 67,
+                                        columnNumber: 13
+                                    }, this)
+                                }, void 0, false, {
+                                    fileName: "[project]/Desktop/TrashVerseWeb-updated/components/ContactUs.js",
+                                    lineNumber: 66,
                                     columnNumber: 13
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$Desktop$2f$TrashVerseWeb$2d$updated$2f$node_modules$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1640,20 +1744,20 @@ function ContactUs() {
                                             children: "Abia State, Nigeria"
                                         }, void 0, false, {
                                             fileName: "[project]/Desktop/TrashVerseWeb-updated/components/ContactUs.js",
-                                            lineNumber: 45,
+                                            lineNumber: 72,
                                             columnNumber: 15
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$Desktop$2f$TrashVerseWeb$2d$updated$2f$node_modules$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
                                             children: "hello@trashverse.com"
                                         }, void 0, false, {
                                             fileName: "[project]/Desktop/TrashVerseWeb-updated/components/ContactUs.js",
-                                            lineNumber: 46,
+                                            lineNumber: 73,
                                             columnNumber: 15
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/Desktop/TrashVerseWeb-updated/components/ContactUs.js",
-                                    lineNumber: 44,
+                                    lineNumber: 71,
                                     columnNumber: 13
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$Desktop$2f$TrashVerseWeb$2d$updated$2f$node_modules$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1665,12 +1769,12 @@ function ContactUs() {
                                                 className: "w-5 h-5 hover:text-green-700 cursor-pointer"
                                             }, void 0, false, {
                                                 fileName: "[project]/Desktop/TrashVerseWeb-updated/components/ContactUs.js",
-                                                lineNumber: 51,
+                                                lineNumber: 78,
                                                 columnNumber: 54
                                             }, this)
                                         }, void 0, false, {
                                             fileName: "[project]/Desktop/TrashVerseWeb-updated/components/ContactUs.js",
-                                            lineNumber: 51,
+                                            lineNumber: 78,
                                             columnNumber: 15
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$Desktop$2f$TrashVerseWeb$2d$updated$2f$node_modules$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$Desktop$2f$TrashVerseWeb$2d$updated$2f$node_modules$2f$next$2f$link$2e$js__$5b$client$5d$__$28$ecmascript$29$__["default"], {
@@ -1679,12 +1783,12 @@ function ContactUs() {
                                                 className: "w-5 h-5 hover:text-green-700 cursor-pointer"
                                             }, void 0, false, {
                                                 fileName: "[project]/Desktop/TrashVerseWeb-updated/components/ContactUs.js",
-                                                lineNumber: 52,
+                                                lineNumber: 79,
                                                 columnNumber: 87
                                             }, this)
                                         }, void 0, false, {
                                             fileName: "[project]/Desktop/TrashVerseWeb-updated/components/ContactUs.js",
-                                            lineNumber: 52,
+                                            lineNumber: 79,
                                             columnNumber: 15
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$Desktop$2f$TrashVerseWeb$2d$updated$2f$node_modules$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$Desktop$2f$TrashVerseWeb$2d$updated$2f$node_modules$2f$next$2f$link$2e$js__$5b$client$5d$__$28$ecmascript$29$__["default"], {
@@ -1693,12 +1797,12 @@ function ContactUs() {
                                                 className: "w-5 h-5 hover:text-green-700 cursor-pointer"
                                             }, void 0, false, {
                                                 fileName: "[project]/Desktop/TrashVerseWeb-updated/components/ContactUs.js",
-                                                lineNumber: 53,
+                                                lineNumber: 80,
                                                 columnNumber: 64
                                             }, this)
                                         }, void 0, false, {
                                             fileName: "[project]/Desktop/TrashVerseWeb-updated/components/ContactUs.js",
-                                            lineNumber: 53,
+                                            lineNumber: 80,
                                             columnNumber: 15
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$Desktop$2f$TrashVerseWeb$2d$updated$2f$node_modules$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$Desktop$2f$TrashVerseWeb$2d$updated$2f$node_modules$2f$next$2f$link$2e$js__$5b$client$5d$__$28$ecmascript$29$__["default"], {
@@ -1707,24 +1811,24 @@ function ContactUs() {
                                                 className: "w-5 h-5 hover:text-green-700 cursor-pointer"
                                             }, void 0, false, {
                                                 fileName: "[project]/Desktop/TrashVerseWeb-updated/components/ContactUs.js",
-                                                lineNumber: 54,
+                                                lineNumber: 81,
                                                 columnNumber: 84
                                             }, this)
                                         }, void 0, false, {
                                             fileName: "[project]/Desktop/TrashVerseWeb-updated/components/ContactUs.js",
-                                            lineNumber: 54,
+                                            lineNumber: 81,
                                             columnNumber: 15
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/Desktop/TrashVerseWeb-updated/components/ContactUs.js",
-                                    lineNumber: 50,
+                                    lineNumber: 77,
                                     columnNumber: 13
                                 }, this)
                             ]
                         }, void 0, true, {
                             fileName: "[project]/Desktop/TrashVerseWeb-updated/components/ContactUs.js",
-                            lineNumber: 40,
+                            lineNumber: 65,
                             columnNumber: 11
                         }, this)
                     ]
@@ -1738,7 +1842,7 @@ function ContactUs() {
                     children: "© 2026 TrashVerse Inc. All rights reserved."
                 }, void 0, false, {
                     fileName: "[project]/Desktop/TrashVerseWeb-updated/components/ContactUs.js",
-                    lineNumber: 61,
+                    lineNumber: 88,
                     columnNumber: 9
                 }, this)
             ]
